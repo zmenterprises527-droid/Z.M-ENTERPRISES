@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | Z.M ENTERPRISES</title>
+    <meta name="description" content="Explore orthopedic plates, bone screws, interlocking nails, surgical instruments, instrument sets and instrument cases from Z.M ENTERPRISES.">
+    <meta name="theme-color" content="#06275e">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Product page styling */
+        .products-banner {
+            background: linear-gradient(115deg, #061d46 0%, #0756ad 100%);
+            color: #ffffff;
+            padding: 78px 20px 82px;
+            text-align: center;
+        }
+
+        .products-banner .eyebrow {
+            display: inline-block;
+            color: #f2b51b;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 14px;
+        }
+
+        .products-banner h1 {
+            color: #ffffff;
+            font-size: clamp(34px, 5vw, 52px);
+            line-height: 1.15;
+            margin: 0 0 14px;
+        }
+
+        .products-banner p {
+            color: #eef4ff;
+            font-size: 16px;
+            letter-spacing: 1px;
+            margin: 0;
+        }
+
+        .products-area {
+            background: #f3f6fb;
+            padding: 75px 0 85px;
+        }
+
+        .products-intro {
+            max-width: 760px;
+            margin: 0 auto 42px;
+            text-align: center;
+        }
+
+        .products-intro .eyebrow {
+            color: #c18a08;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .products-intro h2 {
+            color: #082b61;
+            font-size: clamp(26px, 3.5vw, 36px);
+            margin: 12px 0;
+        }
+
+        .products-intro p {
+            color: #5d6878;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        .products-grid .product-card {
+            background: #ffffff;
+            border: 1px solid #e1e7f0;
+            border-top: 4px solid #e5aa16;
+            border-radius: 10px;
+            box-shadow: 0 8px 24px rgba(5, 31, 72, 0.07);
+            min-height: 0;
+            overflow: hidden;
+            padding: 20px 20px 25px;
+            text-align: left;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .products-grid .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 30px rgba(5, 31, 72, 0.12);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 155px;
+            margin: 0 0 21px;
+            background: #f8faff;
+            border: 1px dashed #cbd5e3;
+            border-radius: 6px;
+        }
+
+        .products-grid .product-card h3 {
+            color: #082b61;
+            font-size: 18px;
+            line-height: 1.35;
+            margin: 0 0 10px;
+        }
+
+        .products-grid .product-card p {
+            color: #657184;
+            font-size: 14px;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        .products-contact {
+            margin-top: 48px;
+            padding: 28px 24px;
+            background: #082b61;
+            border-radius: 10px;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .products-contact h2 {
+            color: #ffffff;
+            font-size: 23px;
+            margin: 0 0 9px;
+        }
+
+        .products-contact p {
+            color: #e7eef9;
+            margin: 0 0 19px;
+        }
+
+        .products-contact a {
+            display: inline-block;
+            background: #e8ad19;
+            color: #071f49;
+            padding: 12px 23px;
+            border-radius: 5px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        @media (max-width: 900px) {
+            .products-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .products-banner {
+                padding: 58px 18px;
+            }
+
+            .products-area {
+                padding: 55px 0 65px;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .product-image {
+                height: 170px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="brand" aria-label="Z.M ENTERPRISES Home">
+            <img src="images/logo.png" alt="Z.M ENTERPRISES - Orthopedic Implants and Instruments">
+        </a>
+
+        <nav aria-label="Main Navigation">
+            <a href="index.html">HOME</a>
+            <a href="products.html" aria-current="page">PRODUCTS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="quality.html">QUALITY</a>
+            <a href="catalogue.html">CATALOGUE</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="products-banner">
+        <span class="eyebrow">Z.M ENTERPRISES</span>
+        <h1>OUR PRODUCTS</h1>
+        <p>ORTHOPEDIC IMPLANTS &amp; SURGICAL INSTRUMENTS</p>
+    </section>
+
+    <section class="products-area">
+        <div class="container">
+
+            <div class="products-intro">
+                <span class="eyebrow">WHAT WE OFFER</span>
+                <h2>OUR PRODUCT RANGE</h2>
+                <p>
+                    Explore our range of orthopedic implants and surgical instruments.
+                    Product photographs will be added to the spaces below.
+                </p>
+            </div>
+
+            <div class="products-grid">
+
+                <article class="product-card">
+                    <div class="product-image" aria-label="Orthopedic plates image space"></div>
+                    <h3>ORTHOPEDIC PLATES</h3>
+                    <p>Different designs and configurations of orthopedic plates.</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image" aria-label="Bone screws image space"></div>
+                    <h3>BONE SCREWS</h3>
+                    <p>Different types and designs of orthopedic screws.</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image" aria-label="Interlocking nails image space"></div>
+                    <h3>INTERLOCKING NAILS</h3>
+                    <p>Orthopedic intramedullary nail systems.</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image" aria-label="Surgical instruments image space"></div>
+                    <h3>SURGICAL INSTRUMENTS</h3>
+                    <p>Instruments for orthopedic surgical procedures.</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image" aria-label="Instrument sets image space"></div>
+                    <h3>INSTRUMENT SETS</h3>
+                    <p>Orthopedic instrument sets for professional use.</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image" aria-label="Instrument cases image space"></div>
+                    <h3>INSTRUMENT CASES</h3>
+                    <p>Storage and organization cases for orthopedic instruments.</p>
+                </article>
+
+            </div>
+
+            <div class="products-contact">
+                <h2>NEED PRODUCT INFORMATION?</h2>
+                <p>Contact Z.M ENTERPRISES for product details and business inquiries.</p>
+                <a href="contact.html">CONTACT US</a>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>ORTHOPEDIC INSTRUMENTS &amp; IMPLANTS</p>
+
+    <div class="footer-contact">
+        <p>Phone / WhatsApp:
+            <a href="https://wa.me/923402705376">+92 340 2705376</a>
+        </p>
+        <p>Email:
+            <a href="mailto:zmenterprises@gmail.com">zmenterprises@gmail.com</a>
+        </p>
+    </div>
+
+    <p class="copyright">© 2026 Z.M ENTERPRISES. ALL RIGHTS RESERVED.</p>
+</footer>
+
+</body>
+</html>

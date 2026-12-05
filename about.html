@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | Z.M ENTERPRISES</title>
+    <meta name="description" content="Learn about Z.M ENTERPRISES, dedicated to orthopedic instruments and implants for medical professionals, distributors and business partners.">
+    <meta name="theme-color" content="#06275e">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .about-banner {
+            background: linear-gradient(115deg, #061d46 0%, #0756ad 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 78px 20px 82px;
+        }
+
+        .about-banner .eyebrow,
+        .about-content .eyebrow,
+        .about-highlight .eyebrow {
+            display: inline-block;
+            color: #f2b51b;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 13px;
+        }
+
+        .about-banner h1 {
+            color: #ffffff;
+            font-size: clamp(34px, 5vw, 50px);
+            line-height: 1.2;
+            margin: 0 0 14px;
+        }
+
+        .about-banner h1 span {
+            color: #f2b51b;
+        }
+
+        .about-banner p {
+            color: #edf3ff;
+            font-size: 16px;
+            letter-spacing: 1px;
+            margin: 0;
+        }
+
+        .about-content {
+            background: #f3f6fb;
+            padding: 75px 0;
+        }
+
+        .about-intro {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 42px 38px;
+            background: #ffffff;
+            border: 1px solid #e1e7f0;
+            border-top: 4px solid #e5aa16;
+            border-radius: 10px;
+            box-shadow: 0 8px 24px rgba(5, 31, 72, 0.07);
+            text-align: center;
+        }
+
+        .about-intro h2,
+        .about-card h2 {
+            color: #082b61;
+            font-size: clamp(25px, 3.5vw, 34px);
+            margin: 0 0 18px;
+        }
+
+        .about-intro p,
+        .about-card p {
+            color: #5d6878;
+            font-size: 15px;
+            line-height: 1.85;
+            margin: 0;
+        }
+
+        .about-values {
+            background: #ffffff;
+            padding: 75px 0;
+        }
+
+        .about-section-heading {
+            text-align: center;
+            margin-bottom: 38px;
+        }
+
+        .about-section-heading .eyebrow {
+            color: #c18a08;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .about-section-heading h2 {
+            color: #082b61;
+            font-size: clamp(26px, 3.5vw, 36px);
+            margin: 12px 0 0;
+        }
+
+        .about-cards {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        .about-card {
+            background: #f8faff;
+            border: 1px solid #e1e7f0;
+            border-top: 4px solid #e5aa16;
+            border-radius: 10px;
+            padding: 32px 28px;
+            text-align: center;
+        }
+
+        .about-highlight {
+            background: #082b61;
+            padding: 48px 20px;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .about-highlight h2 {
+            color: #ffffff;
+            font-size: clamp(23px, 3vw, 30px);
+            margin: 0 0 12px;
+        }
+
+        .about-highlight p {
+            max-width: 720px;
+            margin: 0 auto;
+            color: #e7eef9;
+            line-height: 1.75;
+        }
+
+        .about-highlight a {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 12px 24px;
+            background: #e8ad19;
+            color: #071f49;
+            border-radius: 5px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        @media (max-width: 650px) {
+            .about-banner {
+                padding: 58px 18px;
+            }
+
+            .about-content,
+            .about-values {
+                padding: 55px 0;
+            }
+
+            .about-intro {
+                padding: 30px 22px;
+            }
+
+            .about-cards {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="brand" aria-label="Z.M ENTERPRISES Home">
+            <img src="images/logo.png" alt="Z.M ENTERPRISES">
+        </a>
+
+        <nav aria-label="Main Navigation">
+            <a href="index.html">HOME</a>
+            <a href="products.html">PRODUCTS</a>
+            <a href="about.html" aria-current="page">ABOUT US</a>
+            <a href="quality.html">QUALITY</a>
+            <a href="catalogue.html">CATALOGUE</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="about-banner">
+        <span class="eyebrow">GET TO KNOW US</span>
+        <h1>ABOUT <span>Z.M ENTERPRISES</span></h1>
+        <p>YOUR PARTNER IN ORTHOPEDIC INSTRUMENTS &amp; IMPLANTS</p>
+    </section>
+
+    <section class="about-content">
+        <div class="container">
+            <div class="about-intro">
+                <span class="eyebrow">OUR COMPANY</span>
+                <h2>WHO WE ARE</h2>
+                <p>
+                    Z.M ENTERPRISES is dedicated to orthopedic instruments
+                    and implants. We focus on providing a wide range of
+                    orthopedic products for medical professionals,
+                    distributors and business partners.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-values">
+        <div class="container">
+            <div class="about-section-heading">
+                <span class="eyebrow">OUR PURPOSE &amp; DIRECTION</span>
+                <h2>WHAT DRIVES US</h2>
+            </div>
+
+            <div class="about-cards">
+                <article class="about-card">
+                    <span class="eyebrow">OUR PURPOSE</span>
+                    <h2>OUR MISSION</h2>
+                    <p>
+                        Our mission is to build strong business relationships
+                        by offering quality-focused orthopedic products,
+                        professional service and customer satisfaction.
+                    </p>
+                </article>
+
+                <article class="about-card">
+                    <span class="eyebrow">OUR VISION</span>
+                    <h2>OUR FUTURE</h2>
+                    <p>
+                        We aim to develop Z.M ENTERPRISES into a recognized
+                        international brand in the orthopedic instruments
+                        and implants industry.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-highlight">
+        <div class="container">
+            <span class="eyebrow">Z.M ENTERPRISES</span>
+            <h2>ORTHOPEDIC INSTRUMENTS &amp; IMPLANTS</h2>
+            <p>
+                We welcome inquiries from medical professionals, distributors
+                and business partners.
+            </p>
+            <a href="contact.html">CONTACT US</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>ORTHOPEDIC INSTRUMENTS &amp; IMPLANTS</p>
+
+    <div class="footer-contact">
+        <p>Phone / WhatsApp:
+            <a href="https://wa.me/923402705376">+92 340 2705376</a>
+        </p>
+        <p>Email:
+            <a href="mailto:zmenterprises@gmail.com">zmenterprises@gmail.com</a>
+        </p>
+    </div>
+
+    <p class="copyright">© 2026 Z.M ENTERPRISES. ALL RIGHTS RESERVED.</p>
+</footer>
+
+</body>
+</html>

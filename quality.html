@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quality | Z.M ENTERPRISES</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* Page-specific styling; the shared style.css remains unchanged. */
+footer { border-top: 3px solid #c9a64b; }
+.copyright { border-top: 0.5px solid #34445b; }
+.footer-contact { margin: 14px 0 18px; }
+.footer-contact p { margin: 7px 0; }
+.footer-contact a { color: inherit; text-decoration: none; }
+.footer-contact a:hover { text-decoration: underline; }
+.quality-banner {
+    background: linear-gradient(135deg, #071a35 0%, #123d75 58%, #0b2850 100%);
+    color: #fff;
+    text-align: center;
+    padding: 88px 20px 82px;
+    border-bottom: 3px solid #c9a64b;
+}
+.quality-banner .gold-text,
+.quality-intro .gold-text,
+.quality-values .gold-text,
+.quality-priority .gold-text {
+    display: inline-block;
+    color: #d7b65d;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+.quality-banner h1 {
+    color: #fff;
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.15;
+    margin: 8px 0 16px;
+}
+.quality-banner h1 span { color: #d7b65d; }
+.quality-banner p {
+    color: #e6edf7;
+    max-width: 720px;
+    margin: 0 auto;
+    line-height: 1.8;
+    letter-spacing: .5px;
+}
+.quality-intro,
+.quality-values,
+.quality-priority {
+    padding: 70px 20px;
+    text-align: center;
+}
+.quality-intro { background: #f5f7fb; }
+.quality-intro h2,
+.quality-values h2,
+.quality-priority h2 {
+    color: #102b50;
+    font-size: clamp(25px, 3vw, 34px);
+    margin: 5px 0 18px;
+}
+.quality-intro p,
+.quality-priority p {
+    color: #536174;
+    max-width: 790px;
+    margin: 0 auto;
+    line-height: 1.9;
+    font-size: 16px;
+}
+.quality-values { background: #fff; }
+.quality-values .quality-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 34px;
+}
+.quality-value-card {
+    background: #fff;
+    border: 1px solid #e3e9f1;
+    border-top: 3px solid #c9a64b;
+    border-radius: 8px;
+    padding: 30px 22px;
+    box-shadow: 0 8px 24px rgba(12, 35, 66, .06);
+}
+.quality-value-card h3 {
+    color: #123d75;
+    margin: 0 0 12px;
+    font-size: 19px;
+    letter-spacing: .7px;
+}
+.quality-value-card p {
+    color: #5b6879;
+    margin: 0;
+    line-height: 1.75;
+}
+.quality-priority {
+    background: #f5f7fb;
+    border-top: 1px solid #e6ebf2;
+}
+@media (max-width: 700px) {
+    .quality-banner { padding: 65px 18px; }
+    .quality-intro, .quality-values, .quality-priority { padding: 52px 18px; }
+    .quality-values .quality-grid { grid-template-columns: 1fr; gap: 16px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="Z.M ENTERPRISES">
+        </a>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="products.html">PRODUCTS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="quality.html">QUALITY</a>
+            <a href="catalogue.html">CATALOGUE</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="quality-banner">
+        <div class="container">
+            <span class="gold-text">OUR COMMITMENT</span>
+            <h1>QUALITY &amp; <span>PRECISION</span></h1>
+            <p>OUR COMMITMENT TO PRODUCT QUALITY AND CUSTOMER SATISFACTION</p>
+        </div>
+    </section>
+
+    <section class="quality-intro">
+        <div class="container">
+            <span class="gold-text">QUALITY FIRST</span>
+            <h2>OUR QUALITY APPROACH</h2>
+            <p>
+                At Z.M ENTERPRISES, we believe that quality is essential
+                in orthopedic instruments and implants. Our focus is on
+                product consistency, attention to detail and customer
+                satisfaction.
+            </p>
+        </div>
+    </section>
+
+    <section class="quality-values">
+        <div class="container">
+            <span class="gold-text">OUR STANDARDS</span>
+            <h2>OUR COMMITMENT</h2>
+
+            <div class="quality-grid">
+                <article class="quality-value-card">
+                    <h3>PRECISION</h3>
+                    <p>Attention to detail in orthopedic products.</p>
+                </article>
+
+                <article class="quality-value-card">
+                    <h3>CONSISTENCY</h3>
+                    <p>Focus on consistent product quality.</p>
+                </article>
+
+                <article class="quality-value-card">
+                    <h3>RELIABILITY</h3>
+                    <p>Building trust through professional service.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="quality-priority">
+        <div class="container">
+            <span class="gold-text">Z.M ENTERPRISES</span>
+            <h2>QUALITY IS OUR PRIORITY</h2>
+            <p>
+                We aim to continuously improve our products,
+                services and business relationships.
+            </p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>ORTHOPEDIC INSTRUMENTS &amp; IMPLANTS</p>
+
+    <div class="footer-contact">
+        <p>Phone / WhatsApp:
+            <a href="https://wa.me/923402705376">+92 340 2705376</a>
+        </p>
+        <p>Email:
+            <a href="mailto:zmenterprises@gmail.com">zmenterprises@gmail.com</a>
+        </p>
+    </div>
+
+    <p class="copyright">© 2026 Z.M ENTERPRISES. ALL RIGHTS RESERVED.</p>
+</footer>
+
+</body>
+</html>
