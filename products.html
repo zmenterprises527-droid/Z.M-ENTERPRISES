@@ -5,13 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Products | Z.M ENTERPRISES</title>
-    <meta name="description" content="Explore orthopedic plates, bone screws, interlocking nails, surgical instruments, instrument sets and instrument cases from Z.M ENTERPRISES.">
+    <meta name="description" content="Explore orthopedic plates, bone screws, interlocking nails and instrument cases from Z.M ENTERPRISES.">
     <meta name="theme-color" content="#06275e">
 
     <link rel="stylesheet" href="style.css">
 
     <style>
-        /* Product page styling */
         .products-banner {
             background: linear-gradient(115deg, #061d46 0%, #0756ad 100%);
             color: #ffffff;
@@ -74,17 +73,16 @@
 
         .products-grid {
             display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 25px;
         }
 
         .products-grid .product-card {
             background: #ffffff;
             border: 1px solid #e1e7f0;
-            border-top: 4px solid #e5aa16;
+            border-top: 4px solid #123d75;
             border-radius: 10px;
             box-shadow: 0 8px 24px rgba(5, 31, 72, 0.07);
-            min-height: 0;
             overflow: hidden;
             padding: 20px 20px 25px;
             text-align: left;
@@ -98,11 +96,19 @@
 
         .product-image {
             width: 100%;
-            height: 155px;
+            height: 230px;
             margin: 0 0 21px;
             background: #f8faff;
             border: 1px dashed #cbd5e3;
             border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
         }
 
         .products-grid .product-card h3 {
@@ -149,12 +155,6 @@
             text-decoration: none;
         }
 
-        @media (max-width: 900px) {
-            .products-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-        }
-
         @media (max-width: 600px) {
             .products-banner {
                 padding: 58px 18px;
@@ -170,7 +170,7 @@
             }
 
             .product-image {
-                height: 170px;
+                height: 210px;
             }
         }
     </style>
@@ -181,7 +181,7 @@
 <header>
     <div class="container navbar">
         <a href="index.html" class="brand" aria-label="Z.M ENTERPRISES Home">
-            <img src="images/logo.png" alt="Z.M ENTERPRISES - Orthopedic Implants and Instruments">
+            <img src="images/logo.png" alt="Z.M ENTERPRISES Logo">
         </a>
 
         <nav aria-label="Main Navigation">
@@ -196,10 +196,11 @@
 </header>
 
 <main>
+
     <section class="products-banner">
         <span class="eyebrow">Z.M ENTERPRISES</span>
         <h1>OUR PRODUCTS</h1>
-        <p>ORTHOPEDIC IMPLANTS &amp; SURGICAL INSTRUMENTS</p>
+        <p>ORTHOPEDIC IMPLANTS &amp; INSTRUMENTS</p>
     </section>
 
     <section class="products-area">
@@ -209,45 +210,40 @@
                 <span class="eyebrow">WHAT WE OFFER</span>
                 <h2>OUR PRODUCT RANGE</h2>
                 <p>
-                    Explore our range of orthopedic implants and surgical instruments.
-                    Product photographs will be added to the spaces below.
+                    Explore our range of orthopedic implants and instrument cases.
                 </p>
             </div>
 
             <div class="products-grid">
 
                 <article class="product-card">
-                    <div class="product-image" aria-label="Orthopedic plates image space"></div>
+                    <div class="product-image">
+                        <img src="images/plates.jpg" alt="Orthopedic Plates">
+                    </div>
                     <h3>ORTHOPEDIC PLATES</h3>
                     <p>Different designs and configurations of orthopedic plates.</p>
                 </article>
 
                 <article class="product-card">
-                    <div class="product-image" aria-label="Bone screws image space"></div>
+                    <div class="product-image">
+                        <img src="images/screws.jpg" alt="Bone Screws">
+                    </div>
                     <h3>BONE SCREWS</h3>
                     <p>Different types and designs of orthopedic screws.</p>
                 </article>
 
                 <article class="product-card">
-                    <div class="product-image" aria-label="Interlocking nails image space"></div>
+                    <div class="product-image">
+                        <img src="images/nails.jpg" alt="Interlocking Nails">
+                    </div>
                     <h3>INTERLOCKING NAILS</h3>
                     <p>Orthopedic intramedullary nail systems.</p>
                 </article>
 
                 <article class="product-card">
-                    <div class="product-image" aria-label="Surgical instruments image space"></div>
-                    <h3>SURGICAL INSTRUMENTS</h3>
-                    <p>Instruments for orthopedic surgical procedures.</p>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image" aria-label="Instrument sets image space"></div>
-                    <h3>INSTRUMENT SETS</h3>
-                    <p>Orthopedic instrument sets for professional use.</p>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image" aria-label="Instrument cases image space"></div>
+                    <div class="product-image">
+                        <img src="images/cases.jpg" alt="Instrument Cases">
+                    </div>
                     <h3>INSTRUMENT CASES</h3>
                     <p>Storage and organization cases for orthopedic instruments.</p>
                 </article>
