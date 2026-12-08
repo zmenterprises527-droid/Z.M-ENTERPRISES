@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Catalogue | Z.M ENTERPRISES</title>
     <link rel="stylesheet" href="style.css">
+
     <style>
-        /* Catalogue page styling; shared style.css remains unchanged. */
         .catalogue-banner {
             background: linear-gradient(135deg, #071a35 0%, #123d75 58%, #0b2850 100%);
             color: #ffffff;
@@ -14,73 +14,103 @@
             padding: 82px 20px;
             border-bottom: 3px solid #c9a64b;
         }
+
         .catalogue-banner h1 {
             color: #ffffff;
             font-size: clamp(32px, 5vw, 46px);
             margin: 0 0 14px;
             letter-spacing: 1px;
         }
+
         .catalogue-banner p {
             color: #e6edf7;
             margin: 0;
             line-height: 1.8;
         }
+
         .catalogue-content {
             background: #f5f7fb;
             padding: 70px 20px;
             text-align: center;
         }
+
         .catalogue-content h2 {
             color: #102b50;
             font-size: clamp(25px, 3vw, 34px);
             margin: 0 0 18px;
         }
+
         .catalogue-content > .container > p {
             color: #536174;
             max-width: 780px;
             margin: 0 auto;
             line-height: 1.9;
         }
+
         .catalogue-box {
             max-width: 720px;
             margin: 34px auto 0;
             padding: 38px 24px;
             background: #ffffff;
             border: 1px solid #e3e9f1;
-            border-top: 3px solid #c9a64b;
+            border-top: 4px solid #123d75;
             border-radius: 8px;
             box-shadow: 0 8px 24px rgba(12, 35, 66, .06);
         }
+
         .catalogue-box h3 {
             color: #123d75;
             margin: 0 0 12px;
             letter-spacing: .8px;
         }
+
         .catalogue-box p {
             color: #5b6879;
-            margin: 0;
+            margin: 0 0 25px;
             line-height: 1.8;
         }
+
+        .catalogue-btn {
+            display: inline-block;
+            background: #123d75;
+            color: #ffffff;
+            padding: 13px 25px;
+            margin: 7px;
+            border: 2px solid #123d75;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+        .catalogue-btn:hover {
+            background: #c9a64b;
+            border-color: #c9a64b;
+            color: #071a35;
+        }
+
         footer {
-            border-top: 3px solid #c9a64b;
+            border-top: 3px solid #123d75;
             text-align: center;
         }
+
         .catalogue-footer-contact {
             margin: 14px 0 18px;
         }
+
         .catalogue-footer-contact p {
             margin: 7px 0;
         }
+
         .catalogue-footer-contact a {
             color: inherit;
             text-decoration: none;
         }
-        .catalogue-footer-contact a:hover {
-            text-decoration: underline;
-        }
+
         .copyright {
             border-top: 0.5px solid #34445b;
         }
+
         @media (max-width: 700px) {
             .catalogue-banner { padding: 62px 18px; }
             .catalogue-content { padding: 52px 18px; }
@@ -88,6 +118,7 @@
         }
     </style>
 </head>
+
 <body>
 
 <header>
@@ -108,6 +139,7 @@
 </header>
 
 <main>
+
     <section class="catalogue-banner">
         <div class="container">
             <h1>OUR CATALOGUE</h1>
@@ -117,33 +149,59 @@
 
     <section class="catalogue-content">
         <div class="container">
+
             <h2>PRODUCT CATALOGUE</h2>
+
             <p>
-                Z.M ENTERPRISES offers a range of orthopedic instruments
-                and implants. Our product catalogue will be available here.
+                Explore the Z.M ENTERPRISES product catalogue
+                featuring our orthopedic instruments and implants.
             </p>
 
             <div class="catalogue-box">
-                <h3>CATALOGUE COMING SOON</h3>
-                <p>Our complete product catalogue will be added soon.</p>
+
+                <h3>Z.M ENTERPRISES PRODUCT CATALOGUE</h3>
+
+                <p>
+                    View our complete product catalogue online
+                    or download the PDF for your reference.
+                </p>
+
+                <a class="catalogue-btn"
+                   href="ZM_ENTERPRISES_Catalogue.pdf"
+                   target="_blank">
+                    VIEW CATALOGUE
+                </a>
+
+                <a class="catalogue-btn"
+                   href="ZM_ENTERPRISES_Catalogue.pdf"
+                   download>
+                    DOWNLOAD PDF
+                </a>
+
             </div>
         </div>
     </section>
+
 </main>
 
 <footer>
+
     <p>ORTHOPEDIC INSTRUMENTS &amp; IMPLANTS</p>
 
     <div class="catalogue-footer-contact">
         <p>Phone / WhatsApp:
             <a href="https://wa.me/923402705376">+92 340 2705376</a>
         </p>
+
         <p>Email:
             <a href="mailto:zmenterprises@gmail.com">zmenterprises@gmail.com</a>
         </p>
     </div>
 
-    <p class="copyright">© 2026 Z.M ENTERPRISES. ALL RIGHTS RESERVED.</p>
+    <p class="copyright">
+        © 2026 Z.M ENTERPRISES. ALL RIGHTS RESERVED.
+    </p>
+
 </footer>
 
 </body>
