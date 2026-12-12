@@ -1,12 +1,11 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Orthopedic Plates | Z.M ENTERPRISES</title>
-<meta name="description" content="Explore orthopedic titanium plates and implants from Z.M ENTERPRISES.">
+<title>Products | Z.M ENTERPRISES</title>
+<meta name="description" content="Explore orthopedic plates, bone screws, intramedullary nails and surgical instrument sets from Z.M ENTERPRISES.">
 
 <link rel="stylesheet" href="style.css">
 
@@ -31,16 +30,23 @@
 
 .products-area {
     background: #f3f6fb;
-    padding: 65px 0;
+    padding: 60px 0;
 }
-.products-intro {
+.category-section {
+    margin-bottom: 65px;
+}
+.category-heading {
     text-align: center;
-    max-width: 750px;
-    margin: 0 auto 40px;
+    margin-bottom: 30px;
 }
-.products-intro h2 { color: #082b61; }
-.products-intro p { color: #657184; }
-
+.category-heading h2 {
+    color: #082b61;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.category-heading p {
+    color: #657184;
+}
 .products-grid {
     display: grid;
     grid-template-columns: repeat(3,minmax(0,1fr));
@@ -62,7 +68,7 @@
 }
 .product-image {
     height: 220px;
-    background: #fff;
+    background: white;
     overflow: hidden;
     border-radius: 5px;
 }
@@ -70,6 +76,7 @@
     width: 100%;
     height: 100%;
     object-fit: contain;
+    display: block;
 }
 .product-card h3 {
     color: #082b61;
@@ -82,13 +89,14 @@
     font-size: 13px;
     margin: 0;
 }
-.loading-message {
+.empty-message {
     text-align: center;
-    color: #082b61;
-    padding: 30px;
+    color: #657184;
+    padding: 20px;
+    grid-column: 1 / -1;
 }
 .products-contact {
-    margin-top: 50px;
+    margin-top: 40px;
     padding: 30px 20px;
     background: #082b61;
     color: white;
@@ -105,7 +113,6 @@
     border-radius: 5px;
     font-weight: bold;
 }
-
 @media(max-width:800px) {
     .products-grid { grid-template-columns: repeat(2,1fr); }
 }
@@ -125,7 +132,7 @@
         </a>
         <nav>
             <a href="index.html">HOME</a>
-            <a href="products.html">PRODUCTS</a>
+            <a href="products.html" aria-current="page">PRODUCTS</a>
             <a href="about.html">ABOUT US</a>
             <a href="quality.html">QUALITY</a>
             <a href="catalogue.html">CATALOGUE</a>
@@ -138,25 +145,56 @@
 
 <section class="products-banner">
     <span class="eyebrow">Z.M ENTERPRISES</span>
-    <h1>ORTHOPEDIC PLATES</h1>
+    <h1>OUR PRODUCTS</h1>
     <p>ORTHOPEDIC IMPLANTS &amp; INSTRUMENTS</p>
 </section>
 
 <section class="products-area">
 <div class="container">
 
-<div class="products-intro">
-    <h2>OUR PLATE COLLECTION</h2>
-    <p>Explore our range of orthopedic titanium plates.</p>
-</div>
+<section class="category-section">
+    <div class="category-heading">
+        <h2>ORTHOPEDIC PLATES</h2>
+        <p>Explore our orthopedic titanium plate collection.</p>
+    </div>
+    <div id="platesGrid" class="products-grid">
+        <p class="empty-message">Loading plates...</p>
+    </div>
+</section>
 
-<div id="productsGrid" class="products-grid">
-    <p class="loading-message">Loading product images...</p>
-</div>
+<section class="category-section">
+    <div class="category-heading">
+        <h2>BONE SCREWS</h2>
+        <p>Explore our range of orthopedic screws.</p>
+    </div>
+    <div id="screwsGrid" class="products-grid">
+        <p class="empty-message">Loading screws...</p>
+    </div>
+</section>
+
+<section class="category-section">
+    <div class="category-heading">
+        <h2>INTERLOCKING NAILS</h2>
+        <p>Explore our orthopedic intramedullary nail collection.</p>
+    </div>
+    <div id="nailsGrid" class="products-grid">
+        <p class="empty-message">Loading nails...</p>
+    </div>
+</section>
+
+<section class="category-section">
+    <div class="category-heading">
+        <h2>INSTRUMENT CASES &amp; SETS</h2>
+        <p>Explore our orthopedic surgical instrument sets and cases.</p>
+    </div>
+    <div id="casesGrid" class="products-grid">
+        <p class="empty-message">Loading instrument sets...</p>
+    </div>
+</section>
 
 <div class="products-contact">
     <h2>NEED PRODUCT INFORMATION?</h2>
-    <p>Contact Z.M ENTERPRISES for product details and inquiries.</p>
+    <p>Contact Z.M ENTERPRISES for product details and business inquiries.</p>
     <a href="contact.html">CONTACT US</a>
 </div>
 
@@ -176,31 +214,100 @@
 </footer>
 
 <script>
-const grid = document.getElementById("productsGrid");
+const repoAPI =
+"https://api.github.com/repos/zmenterprises527-droid/Z.M-ENTERPRISES/contents/images";
 
 function makeTitle(filename) {
     return filename
         .replace(/\.[^.]+$/, "")
         .replace(/_\d+$/, "")
         .replace(/[_-]+/g, " ")
-        .replace(/\b\d+(\.\d+)?\/\d+(\.\d+)?mm\b/gi, "")
-        .replace(/\b\d+(\.\d+)?mm\b/gi, "")
         .replace(/\s+/g, " ")
         .trim()
         .replace(/\b\w/g, c => c.toUpperCase());
 }
 
-async function loadProducts() {
-    try {
-        const response = await fetch(
-            "https://api.github.com/repos/zmenterprises527-droid/Z.M-ENTERPRISES/contents/images?ref=main"
-        );
+function getCategory(filename) {
+    const name = filename.toLowerCase();
 
-        if (!response.ok) {
-            throw new Error("Unable to load images");
+    if (/\b(plate|plates|lcp|mini.fragment|reconstruction|tibial|femoral|humeral|condyle|tuberosity)\b/.test(name)) {
+        return "plates";
+    }
+
+    if (/\b(screw|screws|cannulated|cortical|locking|acl|herbert|pedicle|pedical|interference|compression|lag)\b/.test(name)) {
+        return "screws";
+    }
+
+    if (/\b(nail|nails|intramedullary|interlocking|intertan|elastic|pfn|recon)\b/.test(name)) {
+        return "nails";
+    }
+
+    if (/\b(case|cases|instrument|instruments|surgical|extraction|set|sets|tray)\b/.test(name)) {
+        return "cases";
+    }
+
+    return null;
+}
+
+function addProduct(file, grid) {
+    const card = document.createElement("article");
+    card.className = "product-card";
+
+    const imageBox = document.createElement("div");
+    imageBox.className = "product-image";
+
+    const img = document.createElement("img");
+    img.src = file.download_url;
+    img.alt = makeTitle(file.name);
+    img.loading = "lazy";
+
+    const title = document.createElement("h3");
+    title.textContent = makeTitle(file.name);
+
+    const description = document.createElement("p");
+    description.textContent = "Material: Titanium";
+
+    imageBox.appendChild(img);
+    card.appendChild(imageBox);
+    card.appendChild(title);
+    card.appendChild(description);
+
+    grid.appendChild(card);
+}
+
+async function loadProducts() {
+    const grids = {
+        plates: document.getElementById("platesGrid"),
+        screws: document.getElementById("screwsGrid"),
+        nails: document.getElementById("nailsGrid"),
+        cases: document.getElementById("casesGrid")
+    };
+
+    try {
+        let files = [];
+        let page = 1;
+
+        while (true) {
+            const response = await fetch(
+                `${repoAPI}?ref=main&per_page=100&page=${page}`
+            );
+
+            if (!response.ok) {
+                throw new Error("Unable to load images");
+            }
+
+            const batch = await response.json();
+
+            if (!Array.isArray(batch) || batch.length === 0) break;
+
+            files = files.concat(batch);
+
+            if (batch.length < 100) break;
+
+            page++;
         }
 
-        const files = await response.json();
+        Object.values(grids).forEach(grid => grid.innerHTML = "");
 
         const images = files.filter(file =>
             file.type === "file" &&
@@ -208,42 +315,26 @@ async function loadProducts() {
             file.name.toLowerCase() !== "logo.png"
         );
 
-        grid.innerHTML = "";
-
-        if (!images.length) {
-            grid.innerHTML = "<p>No product images found.</p>";
-            return;
-        }
-
         images.forEach(file => {
-            const card = document.createElement("article");
-            card.className = "product-card";
+            const category = getCategory(file.name);
 
-            const imageBox = document.createElement("div");
-            imageBox.className = "product-image";
+            if (category && grids[category]) {
+                addProduct(file, grids[category]);
+            }
+        });
 
-            const img = document.createElement("img");
-            img.src = file.download_url;
-            img.alt = makeTitle(file.name);
-            img.loading = "lazy";
-
-            const title = document.createElement("h3");
-            title.textContent = makeTitle(file.name);
-
-            const description = document.createElement("p");
-            description.textContent = "Material: Titanium";
-
-            imageBox.appendChild(img);
-            card.appendChild(imageBox);
-            card.appendChild(title);
-            card.appendChild(description);
-
-            grid.appendChild(card);
+        Object.values(grids).forEach(grid => {
+            if (!grid.children.length) {
+                grid.innerHTML =
+                    "<p class='empty-message'>No product images found in this category.</p>";
+            }
         });
 
     } catch (error) {
-        grid.innerHTML =
-            "<p class='loading-message'>Products could not load. Please refresh the page.</p>";
+        Object.values(grids).forEach(grid => {
+            grid.innerHTML =
+                "<p class='empty-message'>Products could not load. Please refresh the page.</p>";
+        });
     }
 }
 
@@ -252,4 +343,3 @@ loadProducts();
 
 </body>
 </html>
-```
