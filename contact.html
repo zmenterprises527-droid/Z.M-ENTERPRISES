@@ -3,107 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Z.M ENTERPRISES</title>
+    <title>Contact Z.M ENTERPRISES | Product & Export Inquiries</title>
+    <meta name="description" content="Contact Z.M ENTERPRISES for orthopedic implants, surgical instruments and international export inquiries.">
+    <meta name="theme-color" content="#06275e">
     <link rel="stylesheet" href="style.css">
     <style>
-        /* Contact page styling; shared style.css remains unchanged. */
         .contact-banner {
             background: linear-gradient(135deg, #071a35 0%, #123d75 58%, #0b2850 100%);
-            color: #ffffff;
-            text-align: center;
-            padding: 82px 20px;
+            color: #fff; text-align: center; padding: 75px 20px;
             border-bottom: 3px solid #c9a64b;
         }
-        .contact-banner h1 {
-            color: #ffffff;
-            font-size: clamp(32px, 5vw, 46px);
-            margin: 0 0 14px;
-            letter-spacing: 1px;
-        }
-        .contact-banner p {
-            color: #e6edf7;
-            margin: 0;
-            line-height: 1.8;
-        }
-        .contact-content {
-            background: #f5f7fb;
-            padding: 70px 20px;
-            text-align: center;
-        }
-        .contact-content h2 {
-            color: #102b50;
-            font-size: clamp(25px, 3vw, 34px);
-            margin: 0 0 16px;
-        }
-        .contact-intro {
-            color: #536174;
-            max-width: 780px;
-            margin: 0 auto;
-            line-height: 1.9;
-        }
-        .contact-details {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 22px;
-            max-width: 850px;
-            margin: 34px auto 0;
-        }
-        .contact-card {
-            background: #ffffff;
-            border: 1px solid #e3e9f1;
-            border-top: 3px solid #c9a64b;
-            border-radius: 8px;
-            padding: 30px 22px;
-            box-shadow: 0 8px 24px rgba(12, 35, 66, .06);
-        }
-        .contact-card h3 {
-            color: #123d75;
-            margin: 0 0 12px;
-            font-size: 18px;
-            letter-spacing: .7px;
-        }
-        .contact-card p {
-            margin: 0;
-            line-height: 1.8;
-            overflow-wrap: anywhere;
-        }
-        .contact-card a {
-            color: #174b88;
-            text-decoration: none;
-            font-weight: 600;
-        }
-        .contact-card a:hover { text-decoration: underline; }
-        footer {
-            border-top: 3px solid #c9a64b;
-            text-align: center;
-        }
-        .contact-footer-details { margin: 14px 0 18px; }
-        .contact-footer-details p { margin: 7px 0; }
-        .contact-footer-details a { color: inherit; text-decoration: none; }
-        .contact-footer-details a:hover { text-decoration: underline; }
-        .copyright { border-top: 0.5px solid #34445b; }
-        @media (max-width: 650px) {
-            .contact-banner { padding: 62px 18px; }
-            .contact-content { padding: 52px 18px; }
-            .contact-details { grid-template-columns: 1fr; gap: 16px; }
+        .contact-banner h1 { color:#fff; font-size:clamp(32px,5vw,46px); margin:0 0 12px; }
+        .contact-banner p { color:#e6edf7; margin:0; line-height:1.8; }
+        .contact-content { background:#f5f7fb; padding:60px 20px; }
+        .contact-content h2 { color:#102b50; text-align:center; font-size:clamp(25px,3vw,34px); }
+        .contact-intro { color:#536174; max-width:780px; margin:0 auto; text-align:center; line-height:1.8; }
+        .contact-details { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; max-width:850px; margin:30px auto 45px; }
+        .contact-card { background:#fff; border:1px solid #e3e9f1; border-top:3px solid #c9a64b; border-radius:8px; padding:25px 20px; text-align:center; box-shadow:0 8px 24px rgba(12,35,66,.06); }
+        .contact-card h3 { color:#123d75; margin:0 0 10px; font-size:17px; }
+        .contact-card p { margin:0; overflow-wrap:anywhere; }
+        .contact-card a { color:#174b88; text-decoration:none; font-weight:600; }
+        .inquiry-wrap { max-width:850px; margin:0 auto; }
+        .inquiry-heading { text-align:center; margin-bottom:25px; }
+        .inquiry-heading .gold-text { color:#b68b2e; font-weight:700; letter-spacing:1.5px; }
+        .inquiry-form { background:#fff; padding:30px; border:1px solid #e3e9f1; border-top:4px solid #c9a64b; border-radius:8px; box-shadow:0 8px 24px rgba(12,35,66,.06); display:grid; grid-template-columns:1fr 1fr; gap:17px; }
+        .inquiry-form label { display:block; color:#123d75; font-weight:600; margin-bottom:7px; }
+        .inquiry-form input, .inquiry-form select, .inquiry-form textarea { width:100%; box-sizing:border-box; padding:12px; border:1px solid #ccd5e2; border-radius:5px; font:inherit; background:#fff; }
+        .inquiry-form textarea { min-height:120px; resize:vertical; }
+        .inquiry-form .full { grid-column:1 / -1; }
+        .inquiry-form button { border:0; cursor:pointer; font:inherit; }
+        .form-note { text-align:center; color:#586579; font-size:14px; margin-top:14px; }
+        footer { border-top:3px solid #c9a64b; text-align:center; }
+        .contact-footer-details { margin:14px 0 18px; }
+        .contact-footer-details p { margin:7px 0; }
+        .contact-footer-details a { color:inherit; text-decoration:none; }
+        .copyright { border-top:.5px solid #34445b; }
+        @media(max-width:650px) {
+            .contact-banner { padding:58px 18px; }
+            .contact-content { padding:45px 16px; }
+            .contact-details, .inquiry-form { grid-template-columns:1fr; }
+            .inquiry-form { padding:22px; }
+            .inquiry-form .full { grid-column:auto; }
         }
     </style>
 </head>
 <body>
-
 <header>
     <div class="container navbar">
-        <a href="index.html" class="brand">
-            <img src="images/logo.png" alt="Z.M ENTERPRISES Logo">
-        </a>
-
-        <nav>
+        <a href="index.html" class="brand"><img src="images/logo.png" alt="Z.M ENTERPRISES Logo"></a>
+        <nav aria-label="Main Navigation">
             <a href="index.html">HOME</a>
             <a href="products.html">PRODUCTS</a>
             <a href="about.html">ABOUT US</a>
             <a href="quality.html">QUALITY</a>
             <a href="catalogue.html">CATALOGUE</a>
-            <a href="contact.html">CONTACT</a>
+            <a href="contact.html" aria-current="page">CONTACT</a>
         </nav>
     </div>
 </header>
@@ -119,20 +73,73 @@
     <section class="contact-content">
         <div class="container">
             <h2>GET IN TOUCH</h2>
-            <p class="contact-intro">
-                For product inquiries and business information, contact us through the details below.
-            </p>
+            <p class="contact-intro">For product information, business cooperation and international export inquiries, contact our team.</p>
 
             <div class="contact-details">
                 <div class="contact-card">
                     <h3>PHONE / WHATSAPP</h3>
-                    <p><a href="https://wa.me/923402705376">03402705376</a></p>
+                    <p><a href="https://wa.me/923402705376">+92 340 2705376</a></p>
                 </div>
-
                 <div class="contact-card">
                     <h3>EMAIL</h3>
                     <p><a href="mailto:zmenterprises527@gmail.com">zmenterprises527@gmail.com</a></p>
                 </div>
+            </div>
+
+            <div class="inquiry-wrap">
+                <div class="inquiry-heading">
+                    <span class="gold-text">WE WELCOME YOUR INQUIRY</span>
+                    <h2>PRODUCT &amp; EXPORT INQUIRY FORM</h2>
+                    <p class="contact-intro">Complete the form below. It will prepare your inquiry in WhatsApp so you can send it directly to Z.M ENTERPRISES.</p>
+                </div>
+
+                <form class="inquiry-form" onsubmit="sendContactInquiry(event)">
+                    <div>
+                        <label for="name">Your Name *</label>
+                        <input id="name" name="name" required>
+                    </div>
+                    <div>
+                        <label for="company">Company / Organization</label>
+                        <input id="company" name="company">
+                    </div>
+                    <div>
+                        <label for="country">Country *</label>
+                        <input id="country" name="country" required placeholder="Enter your country">
+                    </div>
+                    <div>
+                        <label for="email">Email Address</label>
+                        <input id="email" name="email" type="email" placeholder="name@example.com">
+                    </div>
+                    <div>
+                        <label for="type">Inquiry Type</label>
+                        <select id="type" name="type">
+                            <option>Product Information</option>
+                            <option>Distributor / Importer</option>
+                            <option>Hospital / Medical Organization</option>
+                            <option>International Export Inquiry</option>
+                            <option>Other Business Inquiry</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="product">Product Interest</label>
+                        <select id="product" name="product">
+                            <option>Orthopedic Plates</option>
+                            <option>Bone Screws</option>
+                            <option>Interlocking Nails</option>
+                            <option>Surgical Instruments</option>
+                            <option>Instrument Sets &amp; Cases</option>
+                            <option>Multiple Product Categories</option>
+                        </select>
+                    </div>
+                    <div class="full">
+                        <label for="message">Your Message / Requirements *</label>
+                        <textarea id="message" name="message" required placeholder="Please describe the products or information you need."></textarea>
+                    </div>
+                    <div class="full">
+                        <button type="submit" class="btn">SEND INQUIRY VIA WHATSAPP</button>
+                    </div>
+                </form>
+                <p class="form-note">Your message is not stored on this website. WhatsApp opens so you can review and send it.</p>
             </div>
         </div>
     </section>
@@ -140,18 +147,29 @@
 
 <footer>
     <p>ORTHOPEDIC INSTRUMENTS &amp; IMPLANTS</p>
-
     <div class="contact-footer-details">
-        <p>Phone / WhatsApp:
-            <a href="https://wa.me/923402705376">+92 340 2705376</a>
-        </p>
-        <p>Email:
-            <a href="mailto:zmenterprises527@gmail.com">zmenterprises527@gmail.com</a>
-        </p>
+        <p>Phone / WhatsApp: <a href="https://wa.me/923402705376">+92 340 2705376</a></p>
+        <p>Email: <a href="mailto:zmenterprises527@gmail.com">zmenterprises527@gmail.com</a></p>
     </div>
-
     <p class="copyright">© 2026 Z.M ENTERPRISES. ALL RIGHTS RESERVED.</p>
 </footer>
 
+<script>
+function sendContactInquiry(event) {
+    event.preventDefault();
+    const data = new FormData(event.target);
+    const message = [
+        "Z.M ENTERPRISES - PRODUCT / EXPORT INQUIRY",
+        "Name: " + data.get("name"),
+        "Company: " + (data.get("company") || "Not provided"),
+        "Country: " + data.get("country"),
+        "Email: " + (data.get("email") || "Not provided"),
+        "Inquiry Type: " + data.get("type"),
+        "Product Interest: " + data.get("product"),
+        "Message: " + data.get("message")
+    ].join("\\n");
+    window.open("https://wa.me/923402705376?text=" + encodeURIComponent(message), "_blank");
+}
+</script>
 </body>
 </html>
