@@ -3,42 +3,115 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Product Catalogue | Z.M ENTERPRISES</title>
-<meta name="description" content="View and download the Z.M ENTERPRISES orthopedic implants and surgical instruments catalogue.">
+<title>Orthopedic Product Catalogue | Z.M ENTERPRISES</title>
+<meta name="description" content="Explore the Z.M ENTERPRISES orthopedic implants and surgical instruments catalogue. View or download our product catalogue for business inquiries worldwide.">
+<link rel="canonical" href="https://zmenterprises527-droid.github.io/Z.M-ENTERPRISES/catalogue.html">
 <link rel="stylesheet" href="style.css">
 <style>
-.catalogue-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin:26px 0}
-.catalogue-actions a{display:inline-block;padding:13px 24px;border-radius:5px;background:#123d75;color:#fff;text-decoration:none;font-weight:700}
-.catalogue-actions a.secondary{background:#c9a64b;color:#102b4e}
-.catalogue-viewer{width:100%;height:820px;border:1px solid #d9e0e8;border-radius:8px;background:#fff}
-.catalogue-note{margin:12px 0 24px;color:#5b6879;text-align:center}
-@media(max-width:700px){.catalogue-viewer{height:620px}.catalogue-actions a{width:100%;text-align:center}}
+:root{--zm-navy:#09284d;--zm-blue:#174d83;--zm-gold:#c8a34b;--zm-ink:#17283d;--zm-muted:#65758a;--zm-light:#f3f6fa}
+body{background:#f5f7fa;color:var(--zm-ink)}
+.catalogue-hero{position:relative;overflow:hidden;padding:78px 20px 72px;text-align:center;color:#fff;background:linear-gradient(120deg,#071f3d 0%,#123e70 58%,#1c5688 100%);border-bottom:4px solid var(--zm-gold)}
+.catalogue-hero:before,.catalogue-hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;pointer-events:none}
+.catalogue-hero:before{width:360px;height:360px;top:-230px;left:-100px}
+.catalogue-hero:after{width:460px;height:460px;right:-180px;bottom:-330px}
+.catalogue-hero .eyebrow{display:inline-block;margin:0 0 15px;padding:7px 15px;border:1px solid rgba(255,255,255,.35);border-radius:30px;color:#f1d58e;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.catalogue-hero h1{margin:0 0 15px;font-size:clamp(34px,5vw,54px);line-height:1.12;font-weight:800;letter-spacing:.5px}
+.catalogue-hero p{max-width:720px;margin:0 auto;color:#e3ebf5;font-size:17px;line-height:1.7}
+.catalogue-main{max-width:1120px;margin:0 auto;padding:58px 22px 72px}
+.catalogue-intro{text-align:center;max-width:780px;margin:0 auto 34px}
+.catalogue-intro .small-title{color:#a17b25;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.catalogue-intro h2{margin:10px 0 13px;color:var(--zm-navy);font-size:clamp(25px,3vw,34px)}
+.catalogue-intro p{margin:0;color:var(--zm-muted);font-size:16px;line-height:1.8}
+.catalogue-panel{background:#fff;border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 16px 42px rgba(11,37,68,.09);overflow:hidden}
+.catalogue-panel-head{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 26px;border-bottom:1px solid #e8edf3}
+.catalogue-panel-head h3{margin:0;color:var(--zm-navy);font-size:19px}
+.catalogue-panel-head span{color:var(--zm-muted);font-size:13px}
+.catalogue-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:25px}
+.catalogue-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:6px;text-decoration:none;font-size:14px;font-weight:800;letter-spacing:.35px;transition:transform .2s,box-shadow .2s}
+.catalogue-btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(9,40,77,.16)}
+.catalogue-btn.primary{background:var(--zm-navy);color:#fff}
+.catalogue-btn.gold{background:var(--zm-gold);color:#142b47}
+.catalogue-viewer-wrap{padding:0 25px 25px}
+.catalogue-viewer{display:block;width:100%;height:780px;border:1px solid #dce4ed;border-radius:8px;background:#f8fafc}
+.catalogue-fallback{margin:12px 0 0;text-align:center;color:var(--zm-muted);font-size:13px;line-height:1.6}
+.catalogue-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.trust-card{padding:21px 18px;background:#fff;border:1px solid #e4eaf1;border-radius:10px;text-align:center}
+.trust-card strong{display:block;margin-bottom:7px;color:var(--zm-navy);font-size:15px}
+.trust-card p{margin:0;color:var(--zm-muted);font-size:13px;line-height:1.6}
+.catalogue-contact{margin-top:28px;padding:27px 24px;border-radius:12px;background:#0b2b50;color:#fff;text-align:center}
+.catalogue-contact h3{margin:0 0 8px;font-size:21px}
+.catalogue-contact p{margin:0 0 17px;color:#dce6f1;line-height:1.6}
+.catalogue-contact a{color:#f0d28a;text-decoration:none;font-weight:700}
+@media(max-width:760px){.catalogue-hero{padding:58px 18px}.catalogue-main{padding:38px 14px 48px}.catalogue-panel-head{align-items:flex-start;flex-direction:column;padding:19px}.catalogue-actions{padding:19px}.catalogue-btn{width:100%}.catalogue-viewer-wrap{padding:0 12px 14px}.catalogue-viewer{height:590px}.catalogue-trust{grid-template-columns:1fr}.catalogue-intro p{font-size:15px}}
 </style>
 </head>
 <body>
 <header>
-<div class="container navbar">
-<a href="index.html" class="brand"><img src="images/logo.png" alt="Z.M ENTERPRISES Logo"></a>
-<nav>
-<a href="index.html">HOME</a><a href="products.html">PRODUCTS</a><a href="about.html">ABOUT</a><a href="quality.html">QUALITY</a><a href="catalogue.html">CATALOGUE</a><a href="contact.html">CONTACT</a>
-</nav>
-</div>
+  <div class="container navbar">
+    <a href="index.html" class="brand"><img src="images/logo.png" alt="Z.M ENTERPRISES Logo"></a>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="products.html">PRODUCTS</a>
+      <a href="about.html">ABOUT</a>
+      <a href="quality.html">QUALITY</a>
+      <a href="catalogue.html" aria-current="page">CATALOGUE</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+  </div>
 </header>
-<section class="page-banner"><div class="container"><h1>OUR CATALOGUE</h1><p>Explore Our Orthopedic Instruments &amp; Implants</p></div></section>
-<section class="section"><div class="container">
-<h2>PRODUCT CATALOGUE</h2>
-<p>Explore the Z.M ENTERPRISES catalogue of orthopedic implants and surgical instruments.</p>
-<div class="catalogue-actions">
-<a href="ZM_ENTERPRISES_Catalogue.pdf" target="_blank" rel="noopener">VIEW CATALOGUE</a>
-<a class="secondary" href="ZM_ENTERPRISES_Catalogue.pdf" download>DOWNLOAD PDF</a>
-</div>
-<p class="catalogue-note">If the catalogue does not display below, use the View Catalogue or Download PDF button.</p>
-<iframe class="catalogue-viewer" src="ZM_ENTERPRISES_Catalogue.pdf" title="Z.M ENTERPRISES Product Catalogue"></iframe>
-</div></section>
+
+<main>
+  <section class="catalogue-hero">
+    <div class="container">
+      <div class="eyebrow">Z.M ENTERPRISES • Product Collection</div>
+      <h1>ORTHOPEDIC PRODUCT CATALOGUE</h1>
+      <p>Explore our range of orthopedic implants and surgical instruments in one convenient catalogue. View the collection online or download the PDF for reference.</p>
+    </div>
+  </section>
+
+  <section class="catalogue-main">
+    <div class="catalogue-intro">
+      <div class="small-title">Explore our collection</div>
+      <h2>Product Catalogue</h2>
+      <p>Find product information for orthopedic plates, bone screws, interlocking nails, surgical instruments, instrument sets and instrument cases. For product details and business inquiries, contact Z.M ENTERPRISES directly.</p>
+    </div>
+
+    <div class="catalogue-panel">
+      <div class="catalogue-panel-head">
+        <h3>Z.M ENTERPRISES — Official Catalogue</h3>
+        <span>PDF Document</span>
+      </div>
+      <div class="catalogue-actions">
+        <a class="catalogue-btn primary" href="ZM_ENTERPRISES_Catalogue.pdf" target="_blank" rel="noopener">↗ VIEW FULL CATALOGUE</a>
+        <a class="catalogue-btn gold" href="ZM_ENTERPRISES_Catalogue.pdf" download>↓ DOWNLOAD CATALOGUE</a>
+      </div>
+      <div class="catalogue-viewer-wrap">
+        <iframe class="catalogue-viewer" src="ZM_ENTERPRISES_Catalogue.pdf#toolbar=1&navpanes=0&view=FitH" title="Z.M ENTERPRISES orthopedic product catalogue">
+          <p>Your browser cannot display the PDF. Please use the View or Download button above.</p>
+        </iframe>
+        <p class="catalogue-fallback">If the PDF preview does not appear on your device, select “View Full Catalogue” or “Download Catalogue”.</p>
+      </div>
+    </div>
+
+    <div class="catalogue-trust">
+      <div class="trust-card"><strong>Orthopedic Implants</strong><p>Explore plates, screws and interlocking nails.</p></div>
+      <div class="trust-card"><strong>Surgical Instruments</strong><p>Browse instruments, sets and instrument cases.</p></div>
+      <div class="trust-card"><strong>Worldwide Inquiries</strong><p>Contact us for product and export inquiries.</p></div>
+    </div>
+
+    <div class="catalogue-contact">
+      <h3>Need product information?</h3>
+      <p>Contact Z.M ENTERPRISES for catalogue questions and business inquiries.</p>
+      <p><a href="https://wa.me/923402705376">WhatsApp: +92 340 2705376</a> &nbsp; | &nbsp; <a href="mailto:zmenterprises527@gmail.com">zmenterprises527@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+
 <footer>
-<p>© 2026 Z.M ENTERPRISES. All Rights Reserved.</p>
-<p>ORTHOPEDIC INSTRUMENTS &amp; IMPLANTS</p>
-<p>WhatsApp: <a href="https://wa.me/923402705376">+92 340 2705376</a></p>
-<p>Email: <a href="mailto:zmenterprises527@gmail.com">zmenterprises527@gmail.com</a></p>
+  <p>© 2026 Z.M ENTERPRISES. All Rights Reserved.</p>
+  <p>ORTHOPEDIC INSTRUMENTS &amp; IMPLANTS</p>
+  <p>WhatsApp: <a href="https://wa.me/923402705376">+92 340 2705376</a></p>
+  <p>Email: <a href="mailto:zmenterprises527@gmail.com">zmenterprises527@gmail.com</a></p>
 </footer>
-</body></html>
+</body>
+</html>
